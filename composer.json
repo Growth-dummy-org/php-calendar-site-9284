@@ -1,0 +1,13 @@
+{
+  "name": "growth-dummy/php-calendar-site-9284",
+  "description": "PHP calendar web app",
+  "type": "project",
+  "require": {
+    "php": ">=8.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  }
+}
